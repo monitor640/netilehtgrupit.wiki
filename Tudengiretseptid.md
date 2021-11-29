@@ -4,7 +4,8 @@ Veebilehe eesmärk on tuua tudengiteni lihtsad retseptid huvitavad võtmes. Kasu
 Veebilehe ülesehituse eesmärk on näidata milliseid erinevaid elemente on võimalik lisada veebilehele ja kuidas neid on võimalik info edastamiseks kasutada. 
 
 # Kes on tiimiliikmed?
-Maria Malk ja Simon Fox Kruuse
+Simon Fox Kruuse <br>
+Maria Malk
 
 # Milline on tiimisisene tööjaotus?
 Simon:
