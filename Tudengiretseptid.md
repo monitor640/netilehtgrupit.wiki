@@ -17,7 +17,7 @@ Simon:
 - vajalike dokumentide baasi loomine
 - debugging
 
-Maria
+Maria:
 - vahelehed
 - lehel kajastuva informatsiooni hankimine
 - disainielementide loomine
